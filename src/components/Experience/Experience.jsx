@@ -22,9 +22,9 @@ const Experience = () => {
           <div className="hidden md:block h-[1px] flex-grow mx-8 bg-white/10 mb-6" />
         </div>
 
-        <div className="relative pl-8 md:pl-0">
+        <div className="relative pl-9 md:pl-0">
           {/* Vertical Timeline Line */}
-          <div className="absolute left-0 md:left-1/2 top-0 bottom-0 w-px timeline-line opacity-30 hidden md:block" />
+          <div className="absolute left-3 md:left-1/2 top-0 bottom-0 w-px timeline-line opacity-30" />
 
           {/* Timeline Item 1: ESQUARE SOFTWARE */}
           <div className="relative mb-20 md:grid md:grid-cols-2 md:gap-20">
@@ -42,7 +42,7 @@ const Experience = () => {
             </div>
 
             {/* Center Blinking Radar Orb */}
-            <div className="absolute left-[-32px] md:left-1/2 md:-translate-x-1/2 top-4 flex items-center justify-center z-10">
+            <div className="absolute left-3 -translate-x-1/2 md:left-1/2 top-4 flex items-center justify-center z-10">
               <span className="absolute w-6 h-6 rounded-full bg-amber-400 opacity-75 animate-ping pointer-events-none" />
               <div className="relative w-4 h-4 rounded-full bg-[#f59e0b] shadow-[0_0_15px_rgba(245,158,11,0.9)] border-4 border-[#09090b] transition-all duration-300 hover:scale-150 hover:shadow-[0_0_25px_#f59e0b] cursor-pointer" />
             </div>
@@ -147,7 +147,7 @@ const Experience = () => {
               </h3>
             </div>
 
-            <div className="absolute left-[-32px] md:left-1/2 md:-translate-x-1/2 top-4 w-4 h-4 rounded-full bg-gray-600 z-10 border-4 border-[#09090b]" />
+            <div className="absolute left-3 -translate-x-1/2 md:left-1/2 top-4 w-4 h-4 rounded-full bg-gray-600 z-10 border-4 border-[#09090b]" />
 
             <div className="pt-6 md:pt-4 md:order-1">
               <div className="glass-card p-6 rounded-2xl border-dashed border-white/20">

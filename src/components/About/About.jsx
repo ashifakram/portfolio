@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { HiOutlineCommandLine } from 'react-icons/hi2';
 import ashifImg from '../../assets/ashif_img.jpg';
 
 const techPills = [
@@ -82,8 +83,8 @@ const About = () => {
             </div>
 
             {/* Decorative Floating Badge */}
-            <div className="absolute -top-4 -right-4 glass-card p-4 rounded-xl flex items-center gap-3 animate-bounce shadow-xl border border-white/10" style={{ animationDuration: '4s' }}>
-              <span className="material-symbols-outlined text-[#cfbcff] text-2xl" aria-hidden="true">terminal</span>
+            <div className="absolute top-3 right-3 sm:-top-4 sm:-right-4 glass-card p-3 sm:p-4 rounded-xl flex items-center gap-2.5 sm:gap-3 animate-bounce shadow-xl border border-white/10" style={{ animationDuration: '4s' }}>
+              <HiOutlineCommandLine className="text-[#cfbcff] text-xl sm:text-2xl" aria-hidden="true" />
               <div className="flex flex-col">
                 <span className="text-[10px] uppercase font-bold text-gray-400 font-['Geist_Mono']">Stack</span>
                 <span className="text-xs font-bold text-white font-['Inter']">Java Developer</span>

@@ -106,13 +106,13 @@ const CaseStudy = () => {
             <div className="flex flex-col gap-4">
               {archNodes.map((node, i) => (
                 <div key={i} className="flex items-center gap-4 group">
-                  <div className="w-10 h-10 rounded-lg bg-amber-500/15 border border-amber-500/30 flex items-center justify-center group-hover:bg-amber-500 transition-colors">
+                  <div className="w-10 h-10 flex-shrink-0 rounded-lg bg-amber-500/15 border border-amber-500/30 flex items-center justify-center group-hover:bg-amber-500 transition-colors">
                     <span className="material-symbols-outlined text-[#fde68a] group-hover:text-black text-xl">
                       {node.icon}
                     </span>
                   </div>
                   <div className="h-px flex-1 bg-white/10" />
-                  <span className="font-['Geist_Mono'] text-xs text-gray-300 font-medium">
+                  <span className="font-['Geist_Mono'] text-xs text-gray-300 font-medium text-right">
                     {node.title}
                   </span>
                 </div>

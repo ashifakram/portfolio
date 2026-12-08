@@ -17,18 +17,20 @@ import {
   SiNodedotjs,
   SiApachekafka,
   SiJunit5,
+  SiJsonwebtokens,
 } from 'react-icons/si';
-import { FaJava, FaDatabase } from 'react-icons/fa6';
-import { TbLayersIntersect, TbApi, TbCertificate, TbLayoutGrid } from 'react-icons/tb';
+import { FaJava } from 'react-icons/fa6';
+import { GrOracle } from 'react-icons/gr';
+import { TbLayersIntersect, TbApi, TbLayoutGrid } from 'react-icons/tb';
 
 const backendStack = [
   { name: 'Spring Boot', icon: <SiSpringboot className="text-[#6DB33F] text-base" /> },
   { name: 'Spring Security', icon: <SiSpringsecurity className="text-[#6DB33F] text-base" /> },
   { name: 'Microservices', icon: <TbLayoutGrid className="text-[#fde68a] text-base" /> },
   { name: 'Apache Kafka', icon: <SiApachekafka className="text-[#E0234E] text-base" /> },
-  { name: 'Hibernate/JPA', icon: <SiHibernate className="text-[#59666C] dark:text-[#b0bec5] text-base" /> },
+  { name: 'Hibernate/JPA', icon: <SiHibernate className="text-[#bcae79] text-base" /> },
   { name: 'REST APIs', icon: <TbApi className="text-[#f59e0b] text-base" /> },
-  { name: 'JWT Auth', icon: <TbCertificate className="text-[#f59e0b] text-base" /> },
+  { name: 'JWT Auth', icon: <SiJsonwebtokens className="text-[#FB015B] text-base" /> },
 ];
 
 const languages = [
@@ -39,9 +41,9 @@ const languages = [
 ];
 
 const databases = [
-  { name: 'MySQL', icon: <SiMysql className="text-[#4479A1] text-base" /> },
-  { name: 'PostgreSQL', icon: <SiPostgresql className="text-[#4169E1] text-base" /> },
-  { name: 'Oracle DB', icon: <FaDatabase className="text-[#F80000] text-base" /> },
+  { name: 'MySQL', icon: <SiMysql className="text-[#4ea3d1] text-base" /> },
+  { name: 'PostgreSQL', icon: <SiPostgresql className="text-[#60a5fa] text-base" /> },
+  { name: 'Oracle DB', icon: <GrOracle className="text-[#F80000] text-base" /> },
   { name: 'MongoDB', icon: <SiMongodb className="text-[#47A248] text-base" /> },
   { name: 'Redis', icon: <SiRedis className="text-[#DC382D] text-base" /> },
 ];

@@ -1,5 +1,13 @@
 import React, { useEffect, useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { FaGithub } from 'react-icons/fa6';
+import {
+  HiOutlineBars3BottomRight,
+  HiOutlineXMark,
+  HiOutlineCommandLine,
+  HiOutlineArrowDownTray,
+  HiOutlineArrowUpRight,
+} from 'react-icons/hi2';
 import BrandLogo from '../Common/BrandLogo';
 
 const navItems = [
@@ -14,6 +22,7 @@ const navItems = [
 const Navbar = () => {
   const [scrollProgress, setScrollProgress] = useState(0);
   const [activeSection, setActiveSection] = useState('home');
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -41,6 +50,10 @@ const Navbar = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  const handleMobileNavClick = () => {
+    setMobileMenuOpen(false);
+  };
+
   return (
     <>
       {/* Scroll Progress Bar */}
@@ -48,12 +61,11 @@ const Navbar = () => {
 
       {/* TopNavBar */}
       <nav aria-label="Main Navigation" className="fixed top-0 w-full z-50 bg-[#09090b]/80 backdrop-blur-md border-b border-white/10 shadow-sm transition-all duration-300">
-        <div className="flex justify-between items-center max-w-[1200px] mx-auto px-6 h-20">
-          <a href="#home" className="flex items-center gap-3 group font-['Hanken_Grotesk'] text-2xl md:text-3xl font-extrabold tracking-tighter">
-            <BrandLogo className="w-8 h-8 group-hover:scale-110 group-hover:rotate-12 transition-transform duration-300" />
+        <div className="flex justify-between items-center max-w-[1200px] mx-auto px-4 sm:px-6 h-20">
+          <a href="#home" className="flex items-center gap-2.5 sm:gap-3 group font-['Hanken_Grotesk'] text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tighter">
+            <BrandLogo className="w-7 h-7 sm:w-8 sm:h-8 group-hover:scale-110 group-hover:rotate-12 transition-transform duration-300" />
             <span className="google-text-motion">ASHIF.DEV</span>
           </a>
-
 
           <div className="hidden md:flex items-center gap-7">
             {navItems.map((item) => {
@@ -71,12 +83,11 @@ const Navbar = () => {
                 >
                   {item.label}
                 </a>
-
               );
             })}
           </div>
 
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-2.5 sm:gap-4">
             <div className="hidden sm:flex gap-2">
               <a
                 href="https://github.com/ashifakram"
@@ -92,7 +103,7 @@ const Navbar = () => {
                 aria-label="View Technical Skills section"
                 className="icon-glow-btn w-9 h-9 rounded-full glass-card border border-white/10 text-gray-300 hover:text-[#e9ddff] flex items-center justify-center"
               >
-                <span className="material-symbols-outlined text-[18px]" aria-hidden="true">terminal</span>
+                <HiOutlineCommandLine className="text-lg" aria-hidden="true" />
               </a>
             </div>
 
@@ -100,13 +111,83 @@ const Navbar = () => {
               href="./Ashif_Akram_Resume.pdf"
               download="Ashif_Akram_Resume.pdf"
               aria-label="Download Resume PDF"
-              className="btn-modern-primary px-6 py-2.5 rounded-full font-['Inter'] font-semibold text-sm transition-all"
+              className="btn-modern-primary px-4 sm:px-6 py-2 sm:py-2.5 rounded-full font-['Inter'] font-semibold text-xs sm:text-sm transition-all flex items-center gap-1.5"
             >
-              Resume
+              <span>Resume</span>
+              <HiOutlineArrowDownTray className="text-sm sm:text-base" aria-hidden="true" />
             </a>
-          </div>
 
+            {/* Mobile Menu Toggle */}
+            <button
+              type="button"
+              onClick={() => setMobileMenuOpen((prev) => !prev)}
+              aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+              aria-expanded={mobileMenuOpen}
+              className="md:hidden w-10 h-10 rounded-full glass-card border border-white/10 text-gray-200 hover:text-[#fde68a] flex items-center justify-center transition-colors cursor-pointer"
+            >
+              {mobileMenuOpen ? (
+                <HiOutlineXMark className="text-xl" aria-hidden="true" />
+              ) : (
+                <HiOutlineBars3BottomRight className="text-xl" aria-hidden="true" />
+              )}
+            </button>
+          </div>
         </div>
+
+        {/* Mobile Glass Navigation Drawer */}
+        <AnimatePresence>
+          {mobileMenuOpen && (
+            <motion.div
+              initial={{ opacity: 0, height: 0 }}
+              animate={{ opacity: 1, height: 'auto' }}
+              exit={{ opacity: 0, height: 0 }}
+              transition={{ duration: 0.25, ease: 'easeOut' }}
+              className="md:hidden overflow-hidden bg-[#09090b]/95 backdrop-blur-xl border-t border-white/10"
+            >
+              <div className="px-6 py-5 flex flex-col gap-2">
+                {navItems.map((item) => {
+                  const isCurrent = activeSection === item.href.substring(1);
+                  return (
+                    <a
+                      key={item.label}
+                      href={item.href}
+                      onClick={handleMobileNavClick}
+                      aria-current={isCurrent ? 'page' : undefined}
+                      className={`px-4 py-3 rounded-xl font-['Inter'] text-sm font-medium flex items-center justify-between transition-all ${
+                        isCurrent
+                          ? 'bg-amber-500/15 text-[#fde68a] border border-amber-500/30'
+                          : 'text-gray-300 hover:bg-white/5 hover:text-white'
+                      }`}
+                    >
+                      <span>{item.label}</span>
+                      <HiOutlineArrowUpRight className="text-base opacity-60" aria-hidden="true" />
+                    </a>
+                  );
+                })}
+
+                <div className="flex items-center gap-3 pt-3 mt-2 border-t border-white/10">
+                  <a
+                    href="https://github.com/ashifakram"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex-1 py-2.5 px-4 rounded-xl glass-card border border-white/10 text-gray-200 text-xs font-['Geist_Mono'] flex items-center justify-center gap-2"
+                  >
+                    <FaGithub className="text-base" />
+                    <span>GitHub</span>
+                  </a>
+                  <a
+                    href="#skills"
+                    onClick={handleMobileNavClick}
+                    className="flex-1 py-2.5 px-4 rounded-xl glass-card border border-white/10 text-gray-200 text-xs font-['Geist_Mono'] flex items-center justify-center gap-2"
+                  >
+                    <HiOutlineCommandLine className="text-base" />
+                    <span>Tech Stack</span>
+                  </a>
+                </div>
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
       </nav>
     </>
   );

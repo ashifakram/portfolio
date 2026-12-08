@@ -1,16 +1,16 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import {
-  SiSpringboot,
+  SiSpring,
   SiApachekafka,
   SiDocker,
+  SiLangchain,
 } from 'react-icons/si';
 import { FaAws } from 'react-icons/fa6';
 import {
   TbNetwork,
   TbBinaryTree,
   TbCpu,
-  TbBrain,
   TbSparkles,
   TbDatabase,
 } from 'react-icons/tb';
@@ -31,10 +31,10 @@ const coreStrengths = [
 
 const exploringChips = [
   { name: 'Spring AI', icon: <TbCpu className="text-[#6DB33F] text-base" /> },
-  { name: 'LangChain4j', icon: <TbBrain className="text-[#e7c365] text-base" /> },
+  { name: 'LangChain4j', icon: <SiLangchain className="text-[#e7c365] text-base" /> },
   { name: 'RAG Architecture', icon: <TbSparkles className="text-[#cfbcff] text-base" /> },
   { name: 'Vector DBs', icon: <TbDatabase className="text-[#34A853] text-base" /> },
-  { name: 'Spring Cloud', icon: <SiSpringboot className="text-[#6DB33F] text-base" /> },
+  { name: 'Spring Cloud', icon: <SiSpring className="text-[#6DB33F] text-base" /> },
   { name: 'Microservices', icon: <TbNetwork className="text-[#cfbcff] text-base" /> },
   { name: 'Kafka', icon: <SiApachekafka className="text-[#e9ddff] text-base" /> },
   { name: 'Docker', icon: <SiDocker className="text-[#2496ED] text-base" /> },

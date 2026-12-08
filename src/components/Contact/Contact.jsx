@@ -53,7 +53,7 @@ const Contact = () => {
 
 
   return (
-    <section id="contact" className="py-16 max-w-[1200px] mx-auto px-6 relative">
+    <section id="contact" className="py-16 max-w-[1200px] mx-auto px-6 relative overflow-hidden">
       
       {/* Background Glow Blobs */}
       <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-amber-500/10 blur-[120px] rounded-full pointer-events-none -z-10" />
@@ -93,10 +93,10 @@ const Contact = () => {
           <div className="space-y-4">
             {/* Location */}
             <div className="glass-card p-5 rounded-2xl flex items-center gap-4 group border border-white/10 hover:border-amber-400/50 hover:shadow-[0_8px_25px_rgba(245,158,11,0.25)] transition-all">
-              <div className="w-12 h-12 rounded-full bg-amber-500/20 border border-amber-500/30 flex items-center justify-center group-hover:bg-amber-500 transition-colors">
+              <div className="w-12 h-12 flex-shrink-0 rounded-full bg-amber-500/20 border border-amber-500/30 flex items-center justify-center group-hover:bg-amber-500 transition-colors">
                 <span className="material-symbols-outlined text-[#fde68a] group-hover:text-black text-2xl">location_on</span>
               </div>
-              <div>
+              <div className="min-w-0">
                 <p className="font-['Geist_Mono'] text-xs text-gray-400 uppercase">Location Availability</p>
                 <p className="font-['Inter'] text-base font-semibold text-white">Bengaluru, KA, India</p>
                 <p className="font-['Geist_Mono'] text-xs text-[#f59e0b] mt-1 font-medium">Open to: Bengaluru, Hyderabad, Pune & Mumbai</p>
@@ -106,12 +106,12 @@ const Contact = () => {
 
             {/* Email */}
             <div className="glass-card p-5 rounded-2xl flex items-center gap-4 group border border-white/10 hover:border-amber-400/50 hover:shadow-[0_8px_25px_rgba(245,158,11,0.25)] transition-all">
-              <div className="w-12 h-12 rounded-full bg-amber-500/20 border border-amber-500/30 flex items-center justify-center group-hover:bg-amber-500 transition-colors">
+              <div className="w-12 h-12 flex-shrink-0 rounded-full bg-amber-500/20 border border-amber-500/30 flex items-center justify-center group-hover:bg-amber-500 transition-colors">
                 <span className="material-symbols-outlined text-[#fde68a] group-hover:text-black text-2xl">mail</span>
               </div>
-              <div>
+              <div className="min-w-0">
                 <p className="font-['Geist_Mono'] text-xs text-gray-400">Email</p>
-                <a href="mailto:ashifakram1999@gmail.com" className="font-['Inter'] text-base font-semibold text-[#fde68a] hover:text-white transition-colors">
+                <a href="mailto:ashifakram1999@gmail.com" className="font-['Inter'] text-sm sm:text-base font-semibold text-[#fde68a] hover:text-white transition-colors break-all sm:break-normal">
                   ashifakram1999@gmail.com
                 </a>
               </div>
@@ -119,10 +119,10 @@ const Contact = () => {
 
             {/* Phone */}
             <div className="glass-card p-5 rounded-2xl flex items-center gap-4 group border border-white/10 hover:border-amber-400/50 hover:shadow-[0_8px_25px_rgba(245,158,11,0.25)] transition-all">
-              <div className="w-12 h-12 rounded-full bg-amber-500/20 border border-amber-500/30 flex items-center justify-center group-hover:bg-amber-500 transition-colors">
+              <div className="w-12 h-12 flex-shrink-0 rounded-full bg-amber-500/20 border border-amber-500/30 flex items-center justify-center group-hover:bg-amber-500 transition-colors">
                 <span className="material-symbols-outlined text-[#fde68a] group-hover:text-black text-2xl">call</span>
               </div>
-              <div>
+              <div className="min-w-0">
                 <p className="font-['Geist_Mono'] text-xs text-gray-400">Phone</p>
                 <a href="tel:+917663887024" className="font-['Inter'] text-base font-semibold text-[#fde68a] hover:text-white transition-colors">
                   +91 7663887024
