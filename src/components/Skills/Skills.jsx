@@ -80,7 +80,7 @@ const Skills = () => {
         className="grid grid-cols-2 md:grid-cols-4 gap-6"
       >
         <div className="glass-card p-6 sm:p-8 rounded-3xl text-center border border-white/10">
-          <div className="font-['Hanken_Grotesk'] text-4xl sm:text-5xl font-bold text-[#fde68a] mb-1">1.5+</div>
+          <div className="font-['Hanken_Grotesk'] text-4xl sm:text-5xl font-bold text-[#fde68a] mb-1">~2</div>
           <div className="font-['Geist_Mono'] text-xs uppercase text-gray-400">Years Exp.</div>
         </div>
         <div className="glass-card p-6 sm:p-8 rounded-3xl text-center border border-white/10">

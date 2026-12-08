@@ -47,7 +47,7 @@ const About = () => {
             {/* Stats Bento Row */}
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
               <div className="glass-card p-6 rounded-2xl border border-white/10">
-                <span className="font-['Hanken_Grotesk'] text-3xl sm:text-4xl font-bold text-[#e9ddff] block mb-1">1.5+</span>
+                <span className="font-['Hanken_Grotesk'] text-3xl sm:text-4xl font-bold text-[#e9ddff] block mb-1">~2</span>
                 <span className="font-['Geist_Mono'] text-xs text-gray-400 uppercase tracking-widest">Years Exp</span>
               </div>
               <div className="glass-card p-6 rounded-2xl border border-white/10">
@@ -108,7 +108,7 @@ const About = () => {
             Developer Profile
           </h3>
           <p className="font-['Inter'] text-base text-gray-300 mb-8 leading-relaxed max-w-4xl">
-            Java Full Stack Developer with 1.5+ years of experience building web applications. My daily responsibilities focus primarily on backend development using Java, Spring Boot, REST APIs, Spring Security, Redis, and MySQL, alongside building user interfaces with React. Backend engineering is my core interest, and I am actively expanding my knowledge into microservices architecture concepts.
+            Java Full Stack Developer with nearly 2 years of experience building web applications. My daily responsibilities focus primarily on backend development using Java, Spring Boot, REST APIs, Spring Security, Redis, and MySQL, alongside building user interfaces with React. Backend engineering is my core interest, and I am actively expanding my knowledge into microservices architecture concepts.
           </p>
           <div className="flex flex-wrap gap-2.5">
             {techPills.map((pill, idx) => (

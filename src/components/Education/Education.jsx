@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 const stats = [
   { val: '9.23', label: 'CGPA / 10', icon: 'grade', textCol: 'text-[#fde68a]' },
-  { val: '1.5+', label: 'Years Exp', icon: 'history', textCol: 'text-[#f59e0b]' },
+  { val: '~2', label: 'Years Exp', icon: 'history', textCol: 'text-[#f59e0b]' },
   { val: '20+', label: 'Tech Stack', icon: 'code_blocks', textCol: 'text-[#f43f5e]' },
   { val: '5+', label: 'Live Projects', icon: 'rocket_launch', textCol: 'text-[#fde68a]' },
 ];

@@ -53,7 +53,7 @@ const Hero = ({ startTyping = false }) => {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="font-['Inter'] text-base sm:text-lg text-gray-300 max-w-2xl leading-relaxed"
           >
-            Software Developer with 1.5+ years of professional experience building secure backend services and responsive web applications using Java, Spring Boot, REST APIs, and React.
+            Software Developer with nearly 2 years of professional experience building secure backend services and responsive web applications using Java, Spring Boot, REST APIs, and React.
           </motion.p>
 
           <motion.div
@@ -134,7 +134,7 @@ const Hero = ({ startTyping = false }) => {
               Full Stack Reliability
             </h3>
             <div className="flex flex-wrap gap-2 pt-2">
-              {['Java', 'Spring Boot', 'MySQL', 'React'].map((tech) => (
+              {['Java', 'Spring Boot', 'PostgreSQL', 'React'].map((tech) => (
                 <span
                   key={tech}
                   className="skill-pill-magnetic px-3 py-1 bg-white/5 border border-white/10 hover:border-amber-500/40 hover:bg-amber-500/20 hover:text-[#fde68a] hover:shadow-[0_0_12px_rgba(245,158,11,0.25)] rounded-lg text-xs font-['Geist_Mono'] text-gray-300 transition-all duration-300 cursor-default"
@@ -145,10 +145,10 @@ const Hero = ({ startTyping = false }) => {
             </div>
           </div>
 
-          {/* Card 2: 1.5+ Years Exp. */}
+          {/* Card 2: Nearly 2 Years Exp. */}
           <div className="glass-card p-6 rounded-2xl flex flex-col items-center justify-center text-center gap-2">
             <span className="material-symbols-outlined text-[#cfbcff] text-[40px]" aria-hidden="true">bolt</span>
-            <span className="font-['Hanken_Grotesk'] text-4xl font-bold text-white">1.5+</span>
+            <span className="font-['Hanken_Grotesk'] text-4xl font-bold text-white">~2</span>
             <span className="text-gray-400 text-xs font-['Geist_Mono'] uppercase tracking-tight">
               Years Exp.
             </span>
